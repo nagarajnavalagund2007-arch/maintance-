@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Report Issue</title>
+    <style>
+        body {
+            font-family: Arial;
+            background: #e3f2fd;
+            text-align: center;
+        }
+
+        h2 {
+            color: #0d47a1;
+        }
+
+        input, select, textarea {
+            width: 300px;
+            padding: 10px;
+            margin: 10px;
+        }
+
+        button {
+            padding: 10px 20px;
+            background: #2196f3;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #0d47a1;
+        }
+    </style>
+</head>
+<body>
+
+<h2>Report Maintenance Issue</h2>
+
+<form>
+
+<input type="text" placeholder="Name"><br>
+
+<input type="text" placeholder="Branch"><br>
+
+<input type="text" placeholder="Mobile"><br>
+
+<!-- 🔽 LOCATION DROPDOWN -->
+<select>
+    <option value="">Select Location</option>
+    <option>Alfresh Co</option>
+    <option>Cricket Ground</option>
+    <option>Football Ground</option>
+    <option>B-Tech Block</option>
+    <option>Library</option>
+    <option>Law Building</option>
+    <option>Admin Block</option>
+</select><br>
+
+<!-- 🔽 PROBLEM TYPE DROPDOWN -->
+<select>
+    <option value="">Select Problem Type</option>
+    <option>Water Issues</option>
+    <option>Clean Issues</option>
+    <option>Projector Not Working</option>
+    <option>Tables / Fans / Chairs Issue</option>
+</select><br>
+
+<textarea placeholder="Describe Issue"></textarea><br>
+
+<label>Upload Image:</label><br>
+<input type="file"><br><br>
+
+<button type="button" onclick="submitForm()">Submit</button>
+
+</form>
+
+<script>
+function submitForm() {
+    alert("Complaint Submitted Successfully (Demo)");
+}
+</script>
+
+</body>
+</html>
